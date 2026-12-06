@@ -1,0 +1,21 @@
+name: Build Geode Mod
+on:
+  push:
+    branches: ["**"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Android64 Mod
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          target: Android64
+      - name: Upload Mod
+        uses: actions/upload-artifact@v4
+        with:
+          name: wraith-code-unlocker
+          path: build/*.geode
+          
