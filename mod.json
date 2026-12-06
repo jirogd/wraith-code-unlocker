@@ -1,0 +1,14 @@
+{
+    "geode": "v6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "custom.wraith-code-unlocker",
+    "name": "Wraith Code Unlocker",
+    "version": "v1.0.0",
+    "developer": "Jirogd",
+    "description": "Unlocks Cube 485 when typing GD Awards into The Wraith."
+}
